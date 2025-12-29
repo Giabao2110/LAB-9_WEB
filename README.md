@@ -1,8 +1,8 @@
 # Secure Customer API with JWT Authentication
 
 ## Student Information
-- **Name:** Tạ Thanh Vũ
-- **Student ID:** ITITIU21352
+- **Name:** Lê Ngô Gia Bảo 
+- **Student ID:** ITITIU21159
 - **Class:** Web Application Development_S1_2025-26_G02_lab03
 
 ## Features Implemented
